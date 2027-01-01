@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bel Masuk</title>
+<meta name="description" content="Landing page studi kasus bisnis digital tentang Ruangguru dalam bahasa Indonesia, bertema satu hari di sekolah. Pengunjung melihat guru menulis di papan tulis, naik bus sekolah menyusuri sejarah, mencoba simulator kelas 40 siswa, mengerjakan ulangan harian, menonton video kelompok, dan berkenalan dengan lima karakter animasi.">
+<style>
+@font-face{font-family:"Lexend";font-weight:400;font-display:swap;src:url(font/lexend-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Lexend";font-weight:500;font-display:swap;src:url(font/lexend-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Lexend";font-weight:600;font-display:swap;src:url(font/lexend-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Lexend";font-weight:700;font-display:swap;src:url(font/lexend-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Gochi Hand";font-weight:400;font-display:swap;src:url(font/gochi-hand-latin-400-normal.woff2) format("woff2")}
+</style>
+<style>
+:root{--ink:#1c2340;--navy:#22356f;--red:#c8332e;--green:#1f4d40;--sun:#ffc53d;--cream:#fff3d9}
+*{box-sizing:border-box;min-width:0}html{overflow-x:clip;scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16.5px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0;text-wrap:pretty}h2{font-size:clamp(31px,4.6vw,48px);line-height:1.1;font-weight:700;letter-spacing:-.02em;max-width:20ch;text-wrap:balance}h3{font-size:21px;line-height:1.25;font-weight:600}p{max-width:64ch}
+.band{padding:clamp(52px,7vw,92px) max(5vw,16px)}.in{max-width:1200px;margin:auto}.lead{font-size:18px;margin-top:14px}.kapur{font-family:"Gochi Hand",cursive}
+button{font:600 16px Lexend,sans-serif;min-height:44px;border:0;border-radius:8px;cursor:pointer;color:var(--ink)}canvas{display:block;width:100%;height:100%}
+:focus-visible{outline:3px solid #ff8a1f;outline-offset:3px}.src{font-size:14px;margin-top:16px;opacity:.88}
+sup{line-height:0;font-size:12.5px}sup a{color:inherit;font-weight:600;padding:4px 1px;text-underline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+header{position:sticky;top:0;z-index:9;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 max(5vw,16px);border-bottom:3px solid var(--ink)}
+header b{flex:none;font-size:20px}nav{display:flex;overflow-x:auto;scrollbar-width:none}nav a{flex:none;color:inherit;text-decoration:none;font-weight:500;font-size:15px;padding:17px 10px}nav a:hover,nav a.on{background:var(--sun)}
+@media(max-width:1000px){header{gap:12px}header b{font-size:18px}nav a{font-size:14.5px;padding-inline:7px}}
+#mulai{position:relative;height:min(92svh,800px);min-height:670px;overflow:hidden;background:var(--cream)}#mulai>canvas{position:absolute;inset:0}
+.pt{position:relative;color:#fff;padding:clamp(48px,6.4vw,78px) max(8.5vw,38px) 0}.pt>div{max-width:1120px;margin:auto}
+h1{font-size:clamp(36px,5vw,60px);line-height:1.06;font-weight:700;letter-spacing:-.025em;max-width:13ch}.pt p{max-width:40ch;margin-top:14px;font-size:17.5px}
+.mp{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.mp button{background:#ffffff1f;color:#fff;padding:0 15px;box-shadow:inset 0 0 0 2px #ffffff80}.mp button[aria-pressed=true]{background:#fff;color:var(--green)}#bel{background:var(--sun);color:var(--ink);box-shadow:none}
+@media(min-width:621px){.pt>div>*{max-width:min(44vw,560px)}}@media(min-width:621px) and (max-width:900px){#mulai{min-height:700px}.pt>div>*{max-width:49vw}.pt{padding-top:44px}.pt h1{font-size:35px}.pt p{font-size:16px}}
+@media(max-width:620px){#mulai{height:870px}.pt p{font-size:16px}.mp button{padding:0 11px;font-size:15px}}
+</style>
+<header><b>Bel Masuk</b><nav aria-label="Navigasi utama"><a href="#sejarah">Sejarah</a><a href="#ide">Ide bisnis</a><a href="#model">Model bisnis</a><a href="#pemasaran">Pemasaran</a><a href="#ulangan">Ulangan</a><a href="#video">Video</a><a href="#tim">Tim</a><a href="#referensi">Referensi</a></nav></header>
+<section id="mulai"><canvas id="kelas" role="img" aria-label="Guru menerangkan di depan papan tulis, murid bergantian mengangkat tangan"></canvas>
+<div class="pt"><div><h1>Belajar bisnis dari ruang kelas digital</h1><p>Bagaimana kalau guru favoritmu bisa diputar ulang kapan saja? Ruangguru mengubah ide itu menjadi aplikasi belajar dengan puluhan juta pengguna. Yuk, bongkar cara bisnisnya bekerja!</p>
+<div class="mp" role="group" aria-label="Pilih pelajaran di papan tulis"><button data-m="0" aria-pressed="true">Matematika</button><button data-m="1" aria-pressed="false">IPA</button><button data-m="2" aria-pressed="false">Bahasa</button><button data-m="3" aria-pressed="false">Ekonomi</button><button id="bel">Bunyikan bel</button></div></div></div></section>
+
+<style>
+#sejarah{background:var(--navy);color:#fff;padding-inline:0}#sejarah .in{padding-inline:max(5vw,16px);max-width:calc(1200px + 10vw)}
+.jalan{height:clamp(230px,32vw,330px);margin-top:28px}
+.buku{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px max(5vw,16px) 20px;scrollbar-color:#ffffff80 transparent}
+.buku article{flex:0 0 min(560px,86%);scroll-snap-align:center;color:var(--ink);border-radius:4px 14px 14px 4px;padding:24px 26px 30px 66px;background:linear-gradient(90deg,#0000 46px,#e5686199 46px 48px,#0000 48px),repeating-linear-gradient(#fff 0 31px,#cfdcf3 31px 32px)}
+.buku article:first-child{margin-left:max(0px,calc(50vw - 340px))}.buku article:last-child{margin-right:max(0px,calc(50vw - 340px))}
+.buku .th{font-size:46px;line-height:1;color:var(--red)}.buku h3{margin:8px 0 6px;font-size:23px}
+.nv{display:flex;flex-wrap:wrap;gap:8px}.nv button{background:#fff;padding:0 15px}.nv button[aria-current=true]{background:var(--sun)}
+</style>
+<section id="sejarah" class="band"><div class="in"><h2>Naik bus sekolah menyusuri 12 tahun</h2><p class="lead">Geser halaman buku atau pilih tahunnya. Bus akan berhenti di halte yang sesuai.</p></div>
+<div class="jalan"><canvas id="bus" role="img" aria-label="Bus sekolah kuning melewati halte setiap tahun penting"></canvas></div><div class="buku" id="buku" tabindex="0" aria-label="Halaman sejarah"></div><div class="in"><div class="nv" id="nv"></div></div></section>
+
+<style>
+.soal{margin-top:34px;border:3px solid var(--ink);border-radius:12px;overflow:hidden}
+.soal>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 74px;align-items:center;border-top:2px solid #1c234026}.soal>div:first-child{border:0;background:var(--ink);color:#fff}
+.soal>div>*{padding:17px clamp(14px,2.4vw,28px)}.soal svg{width:74px;padding:10px;fill:none;stroke:var(--red);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;animation:cen 6s infinite}
+.soal>div:nth-child(3) svg{animation-delay:.5s}.soal>div:nth-child(4) svg{animation-delay:1s}.soal>div:nth-child(5) svg{animation-delay:1.5s}
+@keyframes cen{0%{stroke-dashoffset:100}10%,92%{stroke-dashoffset:0;opacity:1}100%{opacity:0;stroke-dashoffset:0}}
+.cr{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:30px;margin-top:44px}.cr p{margin-top:6px}
+@media(max-width:620px){.soal>div{grid-template-columns:minmax(0,1fr) 62px}.soal>div>:nth-child(1){grid-column:1/-1;padding-bottom:0;font-weight:600}.soal>div:first-child>:nth-child(1){padding-bottom:16px}.soal>div:first-child>:nth-child(n+2){display:none}.soal svg{width:62px}}
+</style>
+<section id="ide" class="band"><div class="in"><h2>Soalnya: guru bagus tidak ada di semua kota</h2><p class="lead">Belva Devara dan Iman Usman mendirikan Ruangguru pada 2014, saat kuliah di Amerika Serikat. Produk pertamanya mempertemukan siswa dengan guru privat. Model itu sulit membesar karena jumlah guru terbatas dan biayanya berat bagi banyak keluarga, jadi mereka beralih ke aplikasi belajar berlangganan.</p>
+<div class="soal" id="soal"></div>
+<div class="cr"><div><h3>Sekali rekam, dipakai berkali-kali</h3><p>Satu video pelajaran bisa ditonton jutaan siswa tanpa menambah guru.</p></div><div><h3>Menjangkau luar kota besar</h3><p>Pada 2022, lebih dari 70% penggunanya tinggal di luar kota-kota besar.</p></div><div><h3>Belajar sesuai kemampuan</h3><p>Hasil latihan membantu menentukan materi yang perlu diulang siswa.</p></div></div></div></section>
+
+<style>
+#model{background:var(--sun)}
+.tg{display:grid;gap:12px;margin-top:34px}.tg div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:18px;align-items:center}.tg i{display:block;font-style:normal;font-weight:700;background:var(--ink);color:#fff;border-radius:0 8px 8px 0;padding:13px 14px;white-space:nowrap;min-width:max-content}.tg div:first-child i{background:#fff;color:var(--ink)}.tg small{display:block;font-size:14px}
+@media(max-width:620px){.tg div{grid-template-columns:minmax(0,1fr);gap:4px}}
+.lp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:54px;align-items:start}@media(max-width:820px){.lp{grid-template-columns:minmax(0,1fr)}}
+.ua{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.ua b{display:block;font-size:clamp(21px,2.9vw,34px);line-height:1.1;letter-spacing:-.02em}
+.sim{background:#fff;border-radius:14px;padding:clamp(20px,3vw,32px)}.sim label{display:flex;justify-content:space-between;gap:10px;font-weight:600;margin-top:14px}.sim input{width:100%;height:44px;margin:0;font-size:16px;accent-color:var(--red)}
+#bangku{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-top:16px}#bangku svg{width:100%;fill:#1c23402e}#bangku .y{fill:var(--red)}#hasil{font-size:clamp(28px,4vw,40px);font-weight:700;margin-top:14px;line-height:1.15}
+</style>
+<section id="model" class="band"><div class="in"><h2>Masuk gratis, naik kelas kalau butuh</h2><p class="lead">Ruangguru menggabungkan freemium dan langganan: konten gratis menjangkau banyak siswa, lalu sebagian membayar untuk fitur lengkap. Penelitian atas lima edtech Indonesia menemukan dua pola utama: bayar per pemakaian dan langganan. Semakin banyak pendampingan guru, semakin tinggi harganya.</p>
+<div class="tg"><div><span>Konten gratis</span><i style="width:0">Rp0</i></div><div><span>Ruangbelajar + UTBK-SNBT<small>video dan latihan soal</small></span><i style="width:13.2%">Rp39.542 / bulan</i></div><div><span>Brain Academy Online SMA Regular<small>sampai 4 sesi live per minggu</small></span><i style="width:78.7%">mulai Rp236.000 / bulan</i></div><div><span>Brain Academy Online SMA Premium<small>sampai 7 sesi live, ditambah tutor</small></span><i style="width:100%">mulai Rp300.000 / bulan</i></div></div>
+<p class="src">Harga Ruangbelajar untuk tahun ajaran 2025/2026, Brain Academy Online untuk 2026/2027. Harga promo sering berubah. Di luar paket bulanan, guru privat Matematika SD mulai Rp175.000 per sesi 90 menit.</p>
+<div class="lp"><div><h3>Tahun 2021 menjadi tahun laba pertama</h3><div class="ua"><p><b>Rp940 miliar</b>pendapatan 2020</p><p><b>Rp1,52 triliun</b>pendapatan 2021</p><p><b>−Rp18,6 miliar</b>rugi 2020</p><p><b>Rp55 miliar</b>laba 2021</p></div><p class="src">Nilai rupiah kira-kira, dari laporan keuangan yang dikutip DailySocial. Tribunnews menulis laba operasional sekitar Rp27 miliar untuk 2020; kedua media tampaknya memakai ukuran laba yang berbeda.</p>
+<h3 style="margin-top:34px">Sumber uang lain</h3><p style="margin-top:6px">Bimbel tatap muka Brain Academy di 350 lebih cabang, les privat, serta layanan hasil akuisisi: Schoters untuk persiapan kuliah ke luar negeri dan Kalananti untuk kelas coding anak.</p></div>
+<div class="sim"><h3>Simulator satu kelas, 40 siswa</h3><label for="s-siswa">Siswa berlangganan <output id="o-siswa"></output></label><input type="range" id="s-siswa" min="0" max="40" value="6"><label for="s-harga">Harga per bulan <output id="o-harga"></output></label><input type="range" id="s-harga" min="20000" max="500000" step="10000" value="40000"><label for="s-bulan">Lama langganan <output id="o-bulan"></output></label><input type="range" id="s-bulan" min="1" max="12" value="10"><div id="bangku" aria-hidden="true"></div><div id="hasil" aria-live="polite"></div><p id="ket"></p><p class="src">Angka simulator hanya ilustrasi, bukan data Ruangguru.</p></div></div></div></section>
+
+<style>
+#pemasaran{background:var(--red);color:#fff}
+.pm{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(22px,4vw,56px);align-items:center;margin-top:26px}.pm>canvas{height:440px}@media(max-width:820px){.pm{grid-template-columns:minmax(0,1fr)}.pm>canvas{height:360px}}
+.pm dl{margin:0;display:grid;gap:18px}.pm dt{font-size:clamp(30px,4vw,42px);line-height:1.1;font-weight:700}.pm dd{margin:2px 0 0}
+.stp{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;margin-top:48px;padding-top:28px;border-top:3px solid #fff}.stp p{margin-top:6px}
+#ulas{padding-bottom:clamp(40px,5vw,70px)}.pita{display:flex;margin-top:24px;border-radius:10px;overflow:hidden;color:#fff;font-weight:700}.pita span{padding:20px 14px;background:var(--green)}.pita span+span{background:#8a91a5;padding-inline:4px;text-align:center}.pita span+span+span{background:var(--red)}.kt{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:12px}.kt span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:8px;background:var(--c)}
+</style>
+<section id="pemasaran" class="band"><div class="in"><h2>Ruangguru berpromosi lewat tontonan, bukan iklan biasa</h2><p class="lead">Clash of Champions adalah acara adu kecerdasan mahasiswa yang dibuat Ruangguru pada 2024 sebagai cara promosi. Penonton datang karena acaranya seru, lalu mengenal Ruangguru sebagai tempat belajar. Dampaknya terlihat di Instagram Ruangguru.</p>
+<div class="pm"><canvas id="tumpuk" role="img" aria-label="Tumpukan buku: 302.800 interaksi Instagram pada Mei 2024 dan 2.241.491 pada Juni 2024"></canvas><dl><div><dt>Naik sekitar 640%</dt><dd>interaksi Instagram dari Mei ke Juni 2024.</dd></div><div><dt>1,6 → 3,6 juta</dt><dd>pengikut pada periode yang sama.</dd></div><div><dt>88 → 178 berita</dt><dd>yang menyebut Ruangguru dalam sebulan.</dd></div></dl></div>
+<div class="stp"><div><h3>Segmentasi</h3><p>Siswa SD sampai SMA, pejuang UTBK, orang tua, dan pencari beasiswa luar negeri.</p></div><div><h3>Target</h3><p>Siswa Gen Z sebagai pemakai, orang tua sebagai pembayar. Pesannya harus meyakinkan keduanya.</p></div><div><h3>Posisi</h3><p>Teman belajar yang lengkap, dari video di ponsel sampai kelas tatap muka.</p></div></div></div></section>
+<section id="ulas" class="band"><div class="in"><h2>Rapor dari penggunanya</h2><p class="lead">Peneliti membaca 100 ulasan Google Play dari Maret–April 2025. Yang dipuji: materi lengkap dan interaktif. Yang dikeluhkan: aplikasi lambat di sebagian ponsel dan harga langganan.</p><div class="pita" role="img" aria-label="81 ulasan positif, 6 netral, 13 negatif"><span style="width:81%">81</span><span style="width:6%">6</span><span style="width:13%">13</span></div><div class="kt"><span style="--c:var(--green)">Positif</span><span style="--c:#8a91a5">Netral</span><span style="--c:var(--red)">Negatif</span></div></div></section>
+
+<style>
+#ulangan{background:var(--green);color:#fff;border-block:14px solid #b9783f}
+.ul{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,60px);margin-top:12px;align-items:start}@media(max-width:820px){.ul{grid-template-columns:minmax(0,1fr)}}
+.krt{background:#fff;color:var(--ink);border-radius:12px;padding:clamp(20px,3vw,34px);min-height:430px;position:relative}.krt h3{font-size:23px;margin:6px 0 16px}.krt .o{display:block;width:100%;text-align:left;background:#eef1f8;padding:12px 16px;margin-top:9px;font-weight:500}.krt .o.b{background:#cfe8d8;box-shadow:inset 0 0 0 2px var(--green)}.krt .o.s{background:#f8d7d3;box-shadow:inset 0 0 0 2px var(--red)}.krt .o:disabled{color:inherit;cursor:default}#pj{margin:14px 0}#lj,.krt .lg{background:var(--sun);padding:0 22px}
+.cap{display:inline-block;border:6px solid var(--red);color:var(--red);border-radius:14px;padding:6px 26px;font-size:76px;line-height:1.1;transform:rotate(-8deg);margin:22px 0;animation:cap .5s cubic-bezier(.2,1.6,.4,1)}@keyframes cap{from{transform:scale(2.4) rotate(12deg);opacity:0}}
+.cat{list-style:none;padding:0;margin:26px 0 0;font-size:25px;line-height:1.3}.cat li{padding:10px 0;border-bottom:2px dashed #ffffff55}
+</style>
+<section id="ulangan" class="band"><div class="in ul"><div><h2>Ulangan harian</h2><p class="lead">Lima soal dari materi di atas. Catatan di papan ini boleh dicontek.</p><ul class="cat kapur"><li>Berani ganti model saat yang lama sulit membesar.</li><li>Layanan gratis membuka pintu, bantuan guru yang dibayar.</li><li>Konten yang seru bisa mengalahkan iklan biasa.</li><li>Tumbuh terlalu cepat juga ada harganya.</li></ul></div><div class="krt" id="krt"></div></div></section>
+
+<style>
+#video{background:var(--ink);color:#fff}.vd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,4vw,56px);align-items:center}@media(max-width:820px){.vd{grid-template-columns:minmax(0,1fr)}}
+.lyr{background:#fff;padding:12px 12px 26px;position:relative;margin-top:22px;border-radius:0 0 4px 4px}.lyr::before{content:"";position:absolute;inset:-20px -14px auto;height:22px;border-radius:11px;background:#8a91a5}.lyr::after{content:"";position:absolute;left:50%;bottom:-34px;width:3px;height:34px;background:#8a91a5}video{display:block;width:100%;aspect-ratio:848/478;background:#000}
+.ags{list-style:none;padding:0;margin:34px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px}.ags li{flex:1 1 190px;max-width:290px;border:3px solid var(--ink);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}.ags canvas{height:290px}.ags div{padding:14px 16px 16px;border-top:3px solid var(--ink);flex:1}.ags h3{font-size:19px}.ags p{font-variant-numeric:tabular-nums;margin-top:3px}
+@media(max-width:520px){.ags li{flex:1 1 calc(50% - 7px)}.ags canvas{height:225px}.ags div{padding:11px}.ags h3{font-size:17px}.ags p{font-size:15px}}
+#referensi{background:var(--cream)}#ref{columns:2 430px;column-gap:54px;padding-left:28px;margin-top:26px}#ref li{margin:0 0 15px;padding-left:5px;break-inside:avoid;scroll-margin-top:90px;overflow-wrap:anywhere}#ref li:target{background:var(--sun)}#ref a{color:inherit;font-weight:600;text-underline-offset:3px}footer{background:var(--ink);color:#fff;padding:30px max(5vw,16px)}
+</style>
+<section id="video" class="band"><div class="in vd"><div><h2>Video kelompok</h2></div><div class="lyr"><video controls playsinline preload="metadata" poster="poster.jpg" src="video-kelompok.mp4" aria-label="Video kelompok"></video></div></div></section>
+<section id="tim" class="band"><div class="in"><h2>Daftar hadir kelompok</h2><ul class="ags" id="ags"><li><canvas role="img" aria-label="Karakter Mulfiansa sedang menunjuk papan tulis"></canvas><div><h3>Mulfiansa</h3><p>NIM 251031056</p></div></li><li><canvas role="img" aria-label="Karakter Firman Firmansyah Rahman sedang mengangkat tumpukan buku"></canvas><div><h3>Firman Firmansyah Rahman</h3><p>NIM 251031027</p></div></li><li><canvas role="img" aria-label="Karakter Rahmah Kamilah sedang mengangkat tangan"></canvas><div><h3>Rahmah Kamilah</h3><p>NIM 251031010</p></div></li><li><canvas role="img" aria-label="Karakter Fitriani Ruslan sedang membaca buku"></canvas><div><h3>Fitriani Ruslan</h3><p>NIM 251031008</p></div></li><li><canvas role="img" aria-label="Karakter Dista Agustin sedang melempar topi wisuda"></canvas><div><h3>Dista Agustin</h3><p>NIM 251031018</p></div></li></ul></div></section>
+<section id="referensi" class="band"><div class="in"><h2>Referensi</h2><p class="lead">Semua sumber terbit pada 2022–2026 dan diakses 1 Januari 2027.</p><ol id="ref"><li id="r1">Assalamah, T. M. (2024). <a href="https://jcomm.unram.ac.id/index.php/jcomm/article/view/279/149"><i>Strategi viral marketing melalui konten edutainment Clash of Champions by Ruangguru</i></a>. JCommSci: Journal of Media and Communication Science, 7(3), 154–169.</li><li id="r2">Brain Academy. (2026, 9 April). <a href="https://www.brainacademy.id/blog/cabang-bimbel-brain-academy-offline-by-ruangguru"><i>350+ cabang bimbel Brain Academy by Ruangguru hadir di kotamu!</i></a>. Blog Brain Academy.</li><li id="r3">DailySocial. (2022, 5 Juli). <a href="https://en.dailysocial.id/post/ruangguru-announce-acquisition-of-schoters-and-look-forward-to-expanding-product-ecosystem"><i>Ruangguru announce acquisition of Schoters and Kalananti, expand product ecosystem</i></a>. DailySocial.</li><li id="r4">DailySocial. (2023). <a href="https://en.dailysocial.id/post/ruangguru-record-business-profit-in-2021"><i>Ruangguru record business profits in 2021</i></a>. DailySocial.</li><li id="r5">East Ventures. (2022, 18 Mei). <a href="https://east.vc/?p=49816"><i>Ruangguru advances education access in Indonesia by leveraging technology</i></a>. East Ventures.</li><li id="r6">Ekawijaya, A. B., Rahayu, A., &amp; Dirgantari, P. D. (2023). <a href="https://ejournal.upi.edu/index.php/mdb/article/viewFile/57003/22704"><i>Strategi penetapan harga layanan education technology (edtech) Indonesia</i></a>. Jurnal Ilmu Manajemen dan Bisnis, 14(1), 87–97.</li><li id="r7">Indhasari, M. N., &amp; Susyanti, J. (2025). <a href="https://ejurnal.kampusakademik.co.id/index.php/jiem/article/download/4413/3906"><i>Distingsi dan tujuan model bisnis</i></a>. Jurnal Ilmiah Ekonomi dan Manajemen, 3(5), 14–17. DOI: 10.61722/jiem.v3i5.4413</li><li id="r8">Iryanti, Sinda Indira, Zhafirah Nuur Ulima, &amp; Indah Noviyanti. (2025). <a href="https://journal.stieamkop.ac.id/index.php/yume/article/download/8964/5757"><i>Strategi pertumbuhan Ruangguru di industri edutech Indonesia: Inovasi, tantangan, dan prospek masa depan</i></a>. YUME: Journal of Management, 8(2), 793–803.</li><li id="r9">Kumparan. (2022, 20 Juni). <a href="https://kumparan.com/millennial/jumlah-pengguna-ruangguru-capai-38-juta-1yJeGDdKVhz"><i>Jumlah pengguna Ruangguru capai 38 juta</i></a>. Kumparan.</li><li id="r10">Prasetyo, D. (2026, 29 Oktober). <a href="https://algonova.com/ind/id/blog/harga-ruangguru-privat-bimbel-2026"><i>Harga Ruangguru Privat dan bimbel Brain Academy 2026: Rincian untuk orang tua anak SD</i></a>. Algonova (penyedia kursus pesaing).</li><li id="r11">Prasetyo, M. D. A. (2022, 18 November). <a href="https://www.tribunnews.com/techno/2022/11/18/profil-ruangguru-startup-edtech-indonesia-yang-phk-ratusan-karyawannya"><i>Profil Ruangguru, startup edtech Indonesia yang PHK ratusan karyawannya</i></a>. Tribunnews.</li><li id="r12">Ramadhanti, N. A. (2023, 19 September). <a href="https://teknologi.id/amp/sosok/belva-devara-bangun-ruangguru-untuk-tingkatkan-kualitas-pendidikan-di-indonesia"><i>Belva Devara, bangun Ruangguru untuk tingkatkan kualitas pendidikan di Indonesia</i></a>. Teknologi.id.</li><li id="r13">Ruangguru. (2025). <a href="https://www.ruangguru.com/"><i>Paket belajar tahun ajaran 2025/2026</i></a>. Ruangguru.</li><li id="r14">Ruangguru. (2026). <a href="https://www.ruangguru.com/brain-academy-online-sma"><i>Brain Academy Online SMA, tahun ajaran 2026/2027</i></a>. Ruangguru.</li></ol></div></section>
+<footer><div class="in"><p>Dibuat untuk tujuan pendidikan. Ruangguru adalah merek milik pemiliknya, dan situs ini tidak berafiliasi dengan Ruangguru. Semua ilustrasi digambar khusus untuk halaman ini.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),{sin,cos,PI,abs,max,min,hypot,atan2,acos,floor}=Math,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const INK='#1c2340',NAVY='#22356f',RED='#c8332e',GREEN='#1f4d40',SUN='#ffc53d',CREAM='#fff3d9',GREY='#8a91a5',KP='"Gochi Hand",cursive';
+/* ---------- Teks ---------- */
+const hist=[
+['2014','Mulai dari mencarikan guru','Ruangguru lahir sebagai tempat bertemunya siswa dan guru privat. East Ventures menjadi investor pertamanya.'],
+['2019','Belajar lewat ponsel, lalu buka kelas','Aplikasi berlangganan membawa pengguna ke angka 15 juta. Tahun itu juga bimbel tatap muka Brain Academy mulai hadir.'],
+['2021','Dana baru dan laba pertama','Tiger Global memimpin pendanaan sekitar Rp800 miliar. Pendapatan naik menjadi sekitar Rp1,52 triliun dan perusahaan mencatat laba.'],
+['2022','38 juta pengguna, dua akuisisi','Jumlah pengguna diumumkan mencapai 38 juta pada Juni. Sebulan kemudian Ruangguru mengambil alih Schoters dan Kalananti.'],
+['Akhir 2022','Ratusan orang kehilangan pekerjaan','Pada 18 November Ruangguru mengumumkan PHK ratusan pegawai. Banyak orang direkrut saat permintaan melonjak di masa pandemi, lalu kondisi ekonomi berubah. Belva Devara meminta maaf secara terbuka.'],
+['2024','Ruangguru membuat Clash of Champions','Ini acara adu kecerdasan buatan Ruangguru. Pesertanya mahasiswa berprestasi dari kampus dalam dan luar negeri. Tujuannya mengenalkan Ruangguru lewat tontonan yang membuat belajar terlihat seru. Hasilnya, episode pertama ditonton sekitar 2 juta kali dalam tiga hari dan nama Ruangguru makin dikenal.'],
+['2026','Kembali ke kelas, tetap di layar','Brain Academy punya 350 lebih cabang yang memadukan kelas tatap muka dan daring.']];
+$('buku').innerHTML=hist.map(h=>`<article><div class="th kapur">${h[0]}</div><h3>${h[1]}</h3><p>${h[2]}</p></article>`).join('');
+$('nv').innerHTML=hist.map((h,i)=>`<button data-i="${i}">${h[0]}</button>`).join('');
+$('soal').innerHTML='<div><b>Soal</b><b>Jawaban Ruangguru</b><span></span></div>'+[
+['Guru berkualitas menumpuk di kota besar','Pelajaran direkam dan bisa diputar dari mana saja'],['Les privat mahal bagi banyak keluarga','Langganan aplikasi dengan harga puluhan ribu per bulan'],['Internet di daerah lambat dan mahal','Materi bisa diunduh, aplikasi dibuat hemat data'],['Belajar sendiri cepat membosankan','Animasi, permainan, kelas live, dan grup tutor']].map(r=>`<div><span>${r[0]}</span><span>${r[1]}</span><svg viewBox="0 0 60 50" aria-label="Benar" pathLength="100"><path pathLength="100" d="M8 28L22 42L54 6"/></svg></div>`).join('');
+/* ---------- Alat gambar ---------- */
+const line=(c,w,col,...p)=>{c.lineWidth=w;c.strokeStyle=col;c.lineCap=c.lineJoin='round';c.beginPath();p.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.stroke()};
+const oval=(c,x,y,a,b,col)=>{c.fillStyle=col;c.beginPath();c.ellipse(x,y,a,b,0,0,7);c.fill()},disc=(c,x,y,r,col)=>oval(c,x,y,r,r,col);
+const box=(c,x,y,w,h,r,col)=>{c.fillStyle=col;c.beginPath();c.roundRect(x,y,w,h,r);c.fill()};
+const ik=(a,b,L,s)=>{const d=min(hypot(b[0]-a[0],b[1]-a[1]),2*L-.001),t=atan2(b[1]-a[1],b[0]-a[0])+s*acos(d/(2*L));return[a[0]+cos(t)*L,a[1]+sin(t)*L]};
+function fit(cv){const r=cv.getBoundingClientRect(),d=min(devicePixelRatio||1,2),w=r.width,h=r.height;if(cv.width!==floor(w*d)||cv.height!==floor(h*d)){cv.width=floor(w*d);cv.height=floor(h*d)}const c=cv.getContext('2d');c.setTransform(d,0,0,d,0,0);c.clearRect(0,0,w,h);return[c,w,h]}
+
+/* ---------- Tokoh tampak depan, tinggi = 1 ---------- */
+function buku(c,x,y,w,h,col){box(c,x-w/2,y-h,w,h,.008,col);box(c,x-w/2+.012,y-h*.78,w-.012,h*.5,.004,'#fff')}
+function orang(c,t,o){
+  const k=sin(t*5),SL=[-.115,-.6],SR=[.115,-.6],w=!!o.jilbab,Hy=-.79;let hl=[-.17,-.36],hr=[.17,-.36],hop=.006*abs(sin(t*2.5)),q=0;
+  if(o.a==='tunjuk'){hl=[-.27,-.7+.03*sin(t*2)];hr=[.12,-.42]}
+  if(o.a==='angkatbuku'){q=(1-cos(t*2.4))/2;hl=[-.115,-.46-.05*q];hr=[.115,-.46-.05*q]}
+  if(o.a==='tangan'){hr=[.15+.02*sin(t*6),-.9];hl=[-.1,-.42];hop=.03*max(0,sin(t*6))}
+  if(o.a==='baca'){hl=[-.1,-.47];hr=[.1,-.47]}
+  if(o.a==='topi'){q=(t*.55)%1;const u=q<.14?0:(q-.14)/.86;hop=.03*max(0,sin(q*9))*(q<.35);o.ty=-1.02-.34*4*u*(1-u);o.tr=u*6.283;const z=u>.1&&u<.9;hl=[-.16,z?-.83:-.88];hr=[.16,z?-.83:-.88]}
+  oval(c,0,.008,.19,.018,'#1c234040');c.save();c.translate(0,-hop);
+  for(const d of[-1,1]){line(c,.055,w?o.bawah:o.bawah,[d*.055,-.34],[d*.058,-.06]);if(!w)line(c,.088,o.bawah,[d*.055,-.34],[d*.058,-.07]);line(c,.052,'#15182b',[d*.06,-.022],[d*.095,-.018])}
+  if(w){c.fillStyle=o.bawah;c.beginPath();c.moveTo(-.1,-.36);c.lineTo(.1,-.36);c.lineTo(.145+.008*k,-.055);c.quadraticCurveTo(0,-.035,-.145+.008*k,-.055);c.fill();for(const x of[-.05,.01,.065])line(c,.006,'#ffffff30',[x*.7,-.33],[x*1.5,-.07])}
+  c.fillStyle=o.baju;c.beginPath();const b=w?-.3:-.33;c.moveTo(-.1,-.645);c.quadraticCurveTo(0,-.67,.1,-.645);c.quadraticCurveTo(.15,-.62,.128,-.55);c.lineTo(w?.132:.112,b);c.quadraticCurveTo(0,b+.02,w?-.132:-.112,b);c.lineTo(-.128,-.55);c.quadraticCurveTo(-.15,-.62,-.1,-.645);c.fill();
+  box(c,.035,-.53,.05,.05,.006,'#1c23401c');
+  if(!w){line(c,.07,o.kulit,[0,-.69],[0,-.655]);c.fillStyle='#fff';c.beginPath();c.moveTo(-.06,-.665);c.lineTo(0,-.6);c.lineTo(.06,-.665);c.lineTo(.045,-.69);c.lineTo(0,-.64);c.lineTo(-.045,-.69);c.fill();c.fillStyle=o.dasi;c.beginPath();c.moveTo(-.018,-.625);c.lineTo(.018,-.625);c.lineTo(.026,-.43);c.lineTo(0,-.4);c.lineTo(-.026,-.43);c.fill()}
+  if(w){c.fillStyle=o.lipat;c.beginPath();c.moveTo(-.13,Hy);c.quadraticCurveTo(-.19,-.58,-.13,-.52);c.quadraticCurveTo(0,-.45,.13,-.52);c.quadraticCurveTo(.19,-.58,.13,Hy);c.fill();oval(c,0,Hy-.005,.147,.158,o.jilbab);c.fillStyle=o.jilbab;c.beginPath();c.moveTo(-.14,Hy+.02);c.quadraticCurveTo(-.16,-.6,-.1,-.56);c.quadraticCurveTo(.05,-.52,.14,-.6);c.quadraticCurveTo(.17,-.68,.14,Hy+.02);c.fill();oval(c,0,Hy+.012,.1,.108,o.kulit);line(c,.009,o.lipat,[-.07,-.655],[.02,-.625],[.115,-.645])}
+  else{disc(c,-.115,Hy+.01,.026,o.kulit);disc(c,.115,Hy+.01,.026,o.kulit);oval(c,0,Hy,.115,.128,o.kulit);c.fillStyle='#17131f';c.beginPath();c.moveTo(-.125,Hy+.01);c.bezierCurveTo(-.17,Hy-.21,.17,Hy-.21,.125,Hy+.01);if(o.r){c.quadraticCurveTo(.11,Hy-.05,.075,Hy-.07);c.quadraticCurveTo(.02,Hy-.1,0,Hy-.085);c.quadraticCurveTo(-.06,Hy-.03,-.1,Hy-.04)}else{c.quadraticCurveTo(.1,Hy-.07,0,Hy-.075);c.quadraticCurveTo(-.1,Hy-.07,-.125,Hy+.01)}c.fill()}
+  const kd=(t+(o.n||0))%3.6<.13,dn=o.a==='baca'?.012:0;for(const d of[-1,1]){if(kd)line(c,.01,INK,[d*.042-.014,Hy+.014],[d*.042+.014,Hy+.014]);else{oval(c,d*.042,Hy+.012+dn,.0125,.017,INK);disc(c,d*.042+.004,Hy+.006+dn,.0045,'#fff')}line(c,.009,'#3a2418',[d*.026,Hy-.033],[d*.058,Hy-.027]);oval(c,d*.066,Hy+.046,.017,.01,'#e0604a55');if(o.km){c.lineWidth=.009;c.strokeStyle=INK;c.beginPath();c.arc(d*.043,Hy+.012,.03,0,7);c.stroke()}}if(o.km)line(c,.008,INK,[-.013,Hy+.01],[.013,Hy+.01]);
+  c.fillStyle='#fff';c.strokeStyle='#5c2a20';c.lineWidth=.008;c.beginPath();c.arc(0,Hy+.045,.032,.12,PI-.12);c.closePath();c.fill();c.stroke();
+  const ln=(S,H,d)=>{const e=ik(S,H,.155,(H[1]<S[1]?1:-1)*d);if(w)line(c,.068,o.lengan||o.baju,S,e,H);else{line(c,.048,o.kulit,S,e,H);line(c,.076,o.baju,S,[(S[0]+e[0]*1.2)/2.2,(S[1]+e[1]*1.2)/2.2])}disc(c,H[0],H[1],.033,o.kulit)};
+  ln(SL,hl,-1);ln(SR,hr,1);
+  if(o.a==='tunjuk')line(c,.013,'#b9783f',hl,[hl[0]-.3,hl[1]-.13+.03*sin(t*2)]);
+  if(o.a==='angkatbuku'){const y=hl[1]+.015;buku(c,0,y,.27,.055,RED);buku(c,.01,y-.055,.24,.05,SUN);disc(c,hl[0],hl[1],.03,o.kulit);disc(c,hr[0],hr[1],.03,o.kulit)}
+  if(o.a==='baca'){const y=-.46,f=(t*.4)%1;for(const d of[-1,1]){c.fillStyle=RED;c.beginPath();c.moveTo(0,y+.06);c.lineTo(d*.15,y+.03);c.lineTo(d*.15,y-.12);c.lineTo(0,y-.085);c.fill()}if(f<.35){const a=cos(f/.35*PI)*.13;c.fillStyle='#fff';c.beginPath();c.moveTo(0,y-.085);c.lineTo(a,y-.13-.03*sin(f/.35*PI));c.lineTo(a,y-.11);c.lineTo(0,y-.07);c.fill()}disc(c,-.14,y-.02,.03,o.kulit);disc(c,.14,y-.02,.03,o.kulit)}
+  if(o.a==='topi'){c.save();c.translate(0,o.ty);c.rotate(o.tr);c.fillStyle=INK;c.beginPath();c.moveTo(-.16,0);c.lineTo(0,-.055);c.lineTo(.16,0);c.lineTo(0,.055);c.fill();box(c,-.07,.012,.14,.055,.01,NAVY);line(c,.01,SUN,[0,0],[.11,.02],[.11,.085]);c.restore()}
+  c.restore();
+}
+function murid(c,x,y,s,o,a){c.save();c.translate(x,y);c.scale(s,s);
+  if(a>0){const H=[.3+.02*sin(a*9),-.25-.62*min(1,a)];line(c,.1,'#fff',[.26,-.1],[.31,-.36*min(1,a)]);line(c,.07,o.k,[.31,-.36*min(1,a)],H);disc(c,H[0],H[1],.05,o.k)}
+  c.fillStyle='#f4f6fb';c.beginPath();c.moveTo(-.36,.5);c.quadraticCurveTo(-.38,-.1,-.16,-.15);c.lineTo(.16,-.15);c.quadraticCurveTo(.38,-.1,.36,.5);c.fill();
+  if(o.j){oval(c,0,-.36,.215,.235,o.j);c.fillStyle=o.j;c.beginPath();c.moveTo(-.2,-.3);c.quadraticCurveTo(-.28,.02,0,.1);c.quadraticCurveTo(.28,.02,.2,-.3);c.fill();line(c,.012,'#00000022',[-.1,-.1],[0,.04],[.1,-.1])}
+  else{line(c,.13,o.k,[0,-.2],[0,-.13]);disc(c,-.19,-.34,.04,o.k);disc(c,.19,-.34,.04,o.k);oval(c,0,-.37,.19,.21,'#17131f')}c.restore()}
+
+/* ---------- Papan tulis ---------- */
+let mp=0,pt=0,kt=.5,bl=0,hu=!still;
+const arc=(x,y,rx,ry,a,b,n=30)=>Array.from({length:n+1},(_,i)=>{const t=a+(b-a)*i/n;return[x+cos(t)*rx,y+sin(t)*ry]});
+const gm=[
+ {s:[[[.3,.3],[.3,.66],[.72,.66],[.3,.3]],[[.3,.6],[.36,.6],[.36,.66]],[[.3,.3],[.06,.3],[.06,.66],[.3,.66]],[[.3,.66],[.3,.99],[.72,.99],[.72,.66]]],k:[['a',.16,.52],['b',.5,.88],['c',.57,.46],['a² + b² = c²',.5,.13]]},
+ {s:[arc(.5,.55,.4,.14,0,2*PI),arc(0,0,.4,.14,0,2*PI).map(([x,y])=>[.5+x*.5-y*.87,.55+x*.87+y*.5]),arc(0,0,.4,.14,0,2*PI).map(([x,y])=>[.5+x*.5+y*.87,.55-x*.87+y*.5]),arc(.5,.55,.05,.05,0,2*PI)],k:[['inti',.5,.72],['elektron',.86,.3],['Susunan atom',.3,.08]]},
+ {s:[[[.04,.5],[.3,.5]],[[.36,.5],[.64,.5]],[[.7,.5],[.97,.5]],[[.17,.54],[.17,.68]],[[.5,.54],[.5,.68]],[[.83,.54],[.83,.68]]],k:[['Kami',.17,.43],['belajar',.5,.43],['bisnis',.83,.43],['subjek',.17,.8],['predikat',.5,.8],['objek',.83,.8],['Pola kalimat',.5,.14]]},
+ {s:[[[.14,.16],[.14,.9],[.92,.9]],arc(.95,.1,.72,.68,PI*.95,PI*.55),arc(.16,.18,.68,.62,PI*.06,PI*.42),arc(.53,.56,.03,.03,0,2*PI)],k:[['harga',.16,.08],['jumlah',.85,1],['titik temu',.72,.55]]}];
+function kapur(c,X,Y,S,p,al){const g=gm[mp];c.save();c.globalAlpha=al;let L=0;const len=g.s.map(s=>{let l=0;for(let i=1;i<s.length;i++)l+=hypot(s[i][0]-s[i-1][0],s[i][1]-s[i-1][1]);L+=l;return l});let sisa=L*min(1,p/.72),U=null;
+  g.s.forEach((s,i)=>{if(sisa<=0)return;c.lineWidth=max(3,S*.014);c.strokeStyle=i%2?'#ffe08a':'#f6fbf7';c.lineCap=c.lineJoin='round';c.setLineDash([len[i]*S,9999]);c.lineDashOffset=len[i]*S-min(sisa,len[i])*S;c.beginPath();s.forEach((q,j)=>j?c.lineTo(X+q[0]*S,Y+q[1]*S):c.moveTo(X+q[0]*S,Y+q[1]*S));c.stroke();if(sisa<len[i]){let r=sisa;for(let j=1;j<s.length;j++){const d=hypot(s[j][0]-s[j-1][0],s[j][1]-s[j-1][1]);if(r<=d){U=[s[j-1][0]+(s[j][0]-s[j-1][0])*r/d,s[j-1][1]+(s[j][1]-s[j-1][1])*r/d];break}r-=d}}sisa-=len[i]});
+  c.setLineDash([]);c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.font=`${max(15,S*.095)}px ${KP}`;g.k.forEach((k,i)=>{c.globalAlpha=al*max(0,min(1,(p-.66-i*.05)*12));c.fillText(k[0],X+k[1]*S,Y+k[2]*S)});c.globalAlpha=al;if(U)box(c,X+U[0]*S-4,Y+U[1]*S-4,16,8,3,'#fff');c.restore()}
+const KL=[{k:'#a8653f'},{k:'#b87449',j:'#f4f6fb'},{k:'#8f5236'},{k:'#b87449',j:'#9db7e8'},{k:'#a8653f'},{k:'#c48357',j:'#f4f6fb'},{k:'#8f5236'}];
+function kelas(){const[c,w,h]=fit($('kelas')),lb=w>900,px=max(w*.045,14),by=h*.79;
+  c.fillStyle=CREAM;c.fillRect(0,0,w,h);c.fillStyle='#f3d9a4';c.fillRect(0,by,w,h);line(c,3,'#d9b673',[0,by],[w,by]);
+  box(c,px-12,12,w-px*2+24,by-58,10,'#b9783f');box(c,px,24,w-px*2,by-82,4,GREEN);
+  c.save();c.globalAlpha=.07;for(let i=0;i<5;i++)line(c,26,'#fff',[px+w*(.1+i*.17),by*.25+i*13],[px+w*(.24+i*.16),by*.16+i*40]);c.restore();
+  box(c,w*.5-60,by-50,120,8,3,'#8f5a2c');box(c,w*.5-40,by-58,26,8,2,'#fff');box(c,w*.5+4,by-62,36,12,3,NAVY);
+  const p=still?1:min(1,pt/5),al=pt>8.4?max(0,1-(pt-8.4)/.8):1;
+  const md=w>620&&!lb,S=lb?min(h*.46,w*.27):md?w*.26:min(w*.44,210);kapur(c,lb?w*.55:md?w*.6:px+26,lb?h*.1:md?h*.085:by-62-S*1.07,S,still?1:p,al);
+  const gs=lb?min(h*.6,430):250;c.save();c.translate(w*(lb?.895:.83),by+gs*.1);c.scale(gs,gs);orang(c,kt,{a:'tunjuk',baju:'#5b86c9',bawah:INK,kulit:'#b87449',dasi:RED,km:1,n:1});c.restore();
+  // bel
+  const bx=w-px-34,bb=46,a=bl>0?sin(bl*38)*.35*min(1,bl):0;c.save();c.translate(bx,bb-14);c.rotate(a);c.fillStyle=SUN;c.beginPath();c.moveTo(-17,26);c.quadraticCurveTo(-13,2,0,2);c.quadraticCurveTo(13,2,17,26);c.fill();disc(c,a*-14,29,5,'#8f5a2c');c.restore();if(bl>0)for(const d of[-1,1])line(c,3,SUN,[bx+d*26,bb-6],[bx+d*34,bb-12]);
+  // pesawat kertas
+  const f=(kt*.085)%1.25;if(f<1&&!still){const X=-60+f*(w+120),yy=u=>h*.56-sin(u*PI)*h*.3+sin(u*14)*12,Y=yy(f),r=atan2(yy(f+.01)-Y,(w+120)*.01);c.save();c.translate(X,Y);c.rotate(r);c.fillStyle='#fff';c.beginPath();c.moveTo(26,0);c.lineTo(-20,-15);c.lineTo(-9,0);c.fill();c.fillStyle='#c9d3ea';c.beginPath();c.moveTo(26,0);c.lineTo(-9,0);c.lineTo(-16,12);c.fill();c.restore()}
+  const n=lb?6:3,ms=lb?min(h*.25,200):150;for(let i=0;i<n;i++){const x=w*(i+.5)/n,cyc=(kt*.5+i*2.3)%7,a=cyc<2?min(1,cyc*3,(2-cyc)*3):0;murid(c,x,h-ms*.16,ms,KL[i],a);box(c,x-ms*.48,h-ms*.14,ms*.96,ms*.06,4,'#b9783f')}c.fillStyle='#8f5a2c';c.fillRect(0,h-ms*.08,0,0)}
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>pel(+b.dataset.m));
+function pel(i){mp=i;pt=0;document.querySelectorAll('[data-m]').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));kelas()}
+$('bel').onclick=()=>{bl=1.6;try{const A=new(window.AudioContext||webkitAudioContext)(),t=A.currentTime;for(let k=0;k<2;k++)[880,1320,2217].forEach((f,i)=>{const o=A.createOscillator(),g=A.createGain();o.frequency.value=f;g.gain.setValueAtTime(.12/(i+1),t+k*.55);g.gain.exponentialRampToValueAtTime(.0005,t+k*.55+.9);o.connect(g).connect(A.destination);o.start(t+k*.55);o.stop(t+k*.55+1)})}catch(e){}};
+
+/* ---------- Bus sekolah ---------- */
+const bk=$('buku'),hl=[...bk.children],nb=[...$('nv').children];let bp=0,ra=0;
+const tuju=()=>{const m=bk.scrollLeft+bk.clientWidth/2,x=hl.map(a=>a.offsetLeft+a.offsetWidth/2);if(m<=x[0])return 0;for(let i=1;i<x.length;i++)if(m<x[i])return i-1+(m-x[i-1])/(x[i]-x[i-1]);return x.length-1};
+nb.forEach((b,i)=>b.onclick=()=>{const a=hl[i];bk.scrollTo({left:a.offsetLeft+a.offsetWidth/2-bk.clientWidth/2,behavior:still?'auto':'smooth'})});
+function bus(){const[c,w,h]=fit($('bus')),g=max(330,w*.42),gy=h*.82,cx=w*.5,X=u=>cx+(u-bp)*g;
+  const s=c.createLinearGradient(0,0,0,gy);s.addColorStop(0,NAVY);s.addColorStop(.35,'#6f9fe0');s.addColorStop(1,'#cfe6ff');c.fillStyle=s;c.fillRect(0,0,w,gy);disc(c,w*.84-bp*12,h*.36,h*.1,'#fff1b8');
+  for(let i=-1;i<9;i++){const x=i*260-(bp*g*.12)%260,y=h*(.26+.07*(i&1));oval(c,x,y,46,12,'#ffffffd0');oval(c,x+18,y-9,26,13,'#ffffffd0')}
+  const L=150,o=bp*g*.45;for(let i=floor(o/L)-1;i<(o+w)/L+1;i++){const x=i*L-o,r=abs(sin(i*12.9))*1,H=h*(.2+.2*r),cl=['#8fa9d8','#a7bce4','#7f9ad0'][((i%3)+3)%3];c.fillStyle=cl;c.fillRect(x,gy-H,L*.74,H);if(i%3===0){c.fillStyle=RED;c.beginPath();c.moveTo(x-8,gy-H);c.lineTo(x+L*.37,gy-H-24);c.lineTo(x+L*.74+8,gy-H);c.fill()}c.fillStyle='#ffffff90';for(let a=0;a<3;a++)for(let b=0;b<max(1,floor(H/34)-1);b++)c.fillRect(x+12+a*34,gy-H+14+b*32,18,16)}
+  for(let i=floor(bp*g*.8/190)-1;i<(bp*g*.8+w)/190+1;i++){const x=i*190-bp*g*.8+60;line(c,8,'#7a4d27',[x,gy],[x,gy-h*.16]);disc(c,x,gy-h*.24,h*.09,GREEN);disc(c,x+8,gy-h*.27,h*.055,'#36705e')}
+  c.fillStyle='#4a5068';c.fillRect(0,gy,w,h);c.fillStyle='#c9cfdd';c.fillRect(0,gy,w,6);for(let x=-((bp*g)%90)-90;x<w;x+=90)box(c,x,gy+(h-gy)*.55,48,5,2,'#fff');
+  hist.forEach((q,i)=>{const x=X(i)+min(150,w*.2);if(x<-140||x>w+60)return;const on=abs(bp-i)<.5;line(c,6,'#fff',[x,gy+4],[x,gy-h*.42]);c.font='700 21px Lexend,sans-serif';const tw=c.measureText(q[0]).width+28;box(c,x-8,gy-h*.42-20,tw,40,7,on?SUN:'#fff');c.fillStyle=INK;c.textAlign='left';c.textBaseline='middle';c.fillText(q[0],x+6,gy-h*.42+1)});
+  const u=min(h*.0042,w*.0027)*1,bo=still?0:sin(ra*2)*1.2;c.save();c.translate(cx-min(40,w*.06),gy+10);c.scale(u,u);oval(c,0,1,112,6,'#1c234055');c.translate(0,bo);box(c,-112,-92,210,78,14,SUN);box(c,70,-60,48,46,10,SUN);box(c,-112,-46,228,8,0,INK);for(let i=0;i<4;i++){box(c,-101+i*39,-82,31,28,5,'#dff0ff');disc(c,-85+i*39,-61,9,['#a8653f','#c48357','#8f5236','#b87449'][i]);c.fillStyle=['#17131f','#f4f6fb','#17131f',RED][i];c.beginPath();c.arc(-85+i*39,-63,10,PI,0);c.fill()}box(c,58,-82,34,34,6,'#dff0ff');box(c,108,-34,10,9,3,'#fff');box(c,-112,-22,228,7,3,'#8f5a2c');c.restore();
+  for(const x of[-66,72]){const X0=cx-min(40,w*.06)+x*u,Y0=gy+10-16*u;disc(c,X0,Y0,18*u,'#15182b');disc(c,X0,Y0,9*u,'#dfe4ef');for(let k=0;k<4;k++){const a=ra+k*PI/2;line(c,2*u,'#15182b',[X0,Y0],[X0+cos(a)*9*u,Y0+sin(a)*9*u])}}
+  const i=Math.round(bp);nb.forEach((b,j)=>b.setAttribute('aria-current',j===i))}
+
+/* ---------- Simulator ---------- */
+$('bangku').innerHTML='<svg viewBox="0 0 30 30"><circle cx="15" cy="8" r="5.5"/><path d="M6 22c0-6 4-8 9-8s9 2 9 8z"/><rect x="2" y="23" width="26" height="4" rx="1"/></svg>'.repeat(40);const rp=v=>'Rp'+v.toLocaleString('id-ID');
+function sim(){const n=+$('s-siswa').value,p=+$('s-harga').value,b=+$('s-bulan').value;$('o-siswa').textContent=n+' dari 40';$('o-harga').textContent=rp(p);$('o-bulan').textContent=b+' bulan';[...$('bangku').children].forEach((e,i)=>e.classList.toggle('y',i<n));$('hasil').textContent=rp(n*p*b);$('ket').textContent=`pemasukan dari satu kelas. ${40-n} siswa lainnya tetap memakai versi gratis.`}
+for(const i of['s-siswa','s-harga','s-bulan'])$(i).addEventListener('input',sim);sim();
+
+/* ---------- Tumpukan buku ---------- */
+let tt=0;const WB=[NAVY,SUN,'#fff3d9','#3c7f6b','#5b86c9'];
+function tumpuk(){const[c,w,h]=fit($('tumpuk')),gy=h-58,T=7.4,bh=min(40,(gy-62)/T-3),bw=min(w*.34,210);box(c,0,gy,w,12,3,'#8f2420');
+  const st=(cx,n,off,jd,nl)=>{for(let i=0;i<Math.ceil(n);i++){const f=min(1,n-i),t0=off+i*.32,u=still?1:max(0,min(1,(tt-t0)/.45));if(u<=0)continue;const y=gy-i*(bh+3),j=u<1?-(1-u*u)*h*.9:0,sh=sin(i*5.1)*9,H=bh*f;box(c,cx-bw/2+sh,y+j-H,bw,H,5,WB[i%5]);if(f>.5){box(c,cx-bw/2+sh+bw-15,y+j-H+4,15,H-8,2,'#fff');c.fillStyle=i%5===1||i%5===2?'#1c234055':'#ffffff66';c.fillRect(cx-bw/2+sh+16,y+j-H+4,5,H-8)}}
+    c.fillStyle='#fff';c.textAlign='center';c.textBaseline='alphabetic';c.font='600 17px Lexend,sans-serif';c.fillText(jd,cx,h-16);c.font='700 25px Lexend,sans-serif';c.fillText(nl,cx,gy-Math.ceil(n-.001)*(bh+3)+(n%1?bh*(1-n%1):0)-14)};
+  st(w*.25,1,0,'Mei 2024','302.800');st(w*.72,T,.5,'Juni 2024','2.241.491')}
+
+/* ---------- Ulangan ---------- */
+const so=[['Apa produk pertama Ruangguru?',['Buku pelajaran cetak','Tempat mencari guru privat','Bimbel tatap muka','Kelas coding anak'],1,'Awalnya Ruangguru mempertemukan siswa dengan guru privat, baru kemudian menjadi aplikasi berlangganan.'],
+['Mengapa model guru privat sulit membesar?',['Siswa tidak suka belajar','Tidak ada internet','Jumlah guru terbatas dan biayanya berat','Dilarang sekolah'],2,'Video bisa dipakai jutaan siswa sekaligus, sedangkan waktu seorang guru terbatas.'],
+['Apa arti freemium?',['Semua layanan gratis','Dasarnya gratis, fitur lengkap berbayar','Bayar sekali untuk selamanya','Gratis hanya untuk guru'],1,'Versi gratis menjaring banyak pengguna, lalu sebagian naik ke paket berbayar.'],
+['Kapan Ruangguru mencatat tahun laba pertamanya menurut DailySocial?',['2014','2019','2021','2024'],2,'Labanya sekitar Rp55 miliar pada 2021.'],
+['Mengapa Clash of Champions ampuh sebagai pemasaran?',['Karena ditonton sebagai hiburan dan ramai dibagikan','Karena tayang setiap jam','Karena memberi diskon 90%','Karena wajib ditonton siswa'],0,'Interaksi Instagram naik sekitar 640% dalam sebulan.']];
+let no=0,nl=0;
+function kartu(){const K=$('krt');if(no>=so.length){const v=nl*20;K.innerHTML=`<h3>Hasil ulanganmu</h3><div class="cap kapur">${v}</div><p>${nl} dari 5 jawaban benar. ${v===100?'Sempurna, kamu boleh pulang duluan.':v>=60?'Bagus. Cek lagi bagian yang salah, ya.':'Coba baca lagi materinya, lalu ulangi.'}</p><p style="margin-top:18px"><button class="lg" id="lg">Ulangi</button></p>`;$('lg').onclick=()=>{no=nl=0;kartu()};return}
+  const q=so[no];K.innerHTML=`<p>Soal ${no+1} dari 5</p><h3>${q[0]}</h3>${q[1].map((o,i)=>`<button class="o" data-o="${i}">${o}</button>`).join('')}<p id="pj" aria-live="polite"></p>`;
+  K.querySelectorAll('.o').forEach(b=>b.onclick=()=>{const i=+b.dataset.o,ok=i===q[2];nl+=ok;K.querySelectorAll('.o').forEach((e,j)=>{e.disabled=true;if(j===q[2])e.classList.add('b')});if(!ok)b.classList.add('s');$('pj').textContent=(ok?'Benar. ':'Belum tepat. ')+q[3];const n=document.createElement('button');n.id='lj';n.textContent=no<4?'Soal berikutnya':'Lihat nilai';n.onclick=()=>{no++;kartu()};K.append(n);n.focus({preventScroll:true})})}
+kartu();
+
+/* ---------- Tim ---------- */
+const tim=[{a:'tunjuk',baju:'#fff',bawah:GREY,kulit:'#b87449',dasi:GREY,r:1,d:'E = mc²',n:0},{a:'angkatbuku',baju:'#fff',bawah:NAVY,kulit:'#a8653f',dasi:NAVY,d:'1 + 1 = 2',n:1},{a:'tangan',baju:'#fff',bawah:GREY,kulit:'#c98a5e',jilbab:'#9db7e8',lipat:'#7893cc',d:'Saya tahu!',n:2},{a:'baca',baju:'#fff',bawah:NAVY,kulit:'#bd7b50',jilbab:SUN,lipat:'#dca024',d:'A B C',n:3},{a:'topi',baju:'#fff',bawah:RED,kulit:'#c48357',jilbab:'#f2a7b8',lipat:'#d9839a',d:'Lulus!',n:4}];
+const kv=[...document.querySelectorAll('#ags canvas')],regu=()=>kv.forEach((v,i)=>{const[c,w,h]=fit(v);c.fillStyle=CREAM;c.fillRect(0,0,w,h);box(c,w*.06,h*.07,w*.88,h*.5,5,'#b9783f');box(c,w*.06+6,h*.07+6,w*.88-12,h*.5-12,2,GREEN);c.fillStyle='#ffffffe0';c.textAlign='left';c.textBaseline='top';c.font=`${min(25,w*.13)}px ${KP}`;c.fillText(tim[i].d,w*.06+15,h*.07+13);c.fillStyle='#e9bd72';c.fillRect(0,h*.84,w,h);c.fillStyle='#d3a257';c.fillRect(0,h*.84,w,3);c.save();c.translate(w*(i?.5:.6),h*.95);const z=min(h*(i===4?.64:.74),w*1.25);c.scale(z,z);orang(c,kt+i*.8,tim[i]);c.restore()});
+
+/* ---------- Putaran utama ---------- */
+const seen=new Map(),io=new IntersectionObserver(es=>es.forEach(e=>{seen.set(e.target,e.isIntersecting);if(e.target.id==='tumpuk'&&e.isIntersecting)tt=0}));const K=$('kelas'),B=$('bus'),T=$('tumpuk'),A=$('ags');[K,B,T,A].forEach(e=>io.observe(e));
+const all=()=>{kelas();bp=tuju();bus();const s=tt;tt=99;tumpuk();tt=s;regu()};
+let t0=0;function tick(n){const d=min((n-t0)/1000,.05);t0=n;
+  if(!still){kt+=d;bl=max(0,bl-d);if(seen.get(K)){pt+=d;if(pt>9.4)pel((mp+1)%4);else kelas()}if(seen.get(A))regu();if(seen.get(T)){tt+=d;if(tt>11)tt=0;tumpuk()}}
+  if(seen.get(B)){const g=tuju(),x=still?g:bp+(g-bp)*min(1,d*5);ra+=(x-bp)*40+(still?0:d*.6*(abs(g-bp)>.002));if(!still||abs(x-bp)>.0004){bp=x;bus()}}
+  requestAnimationFrame(tick)}
+const lk=[...document.querySelectorAll('nav a')],sc=lk.map(a=>document.querySelector(a.hash));addEventListener('scroll',()=>{let k=-1;sc.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)k=i});lk.forEach((a,i)=>a.classList.toggle('on',i===k))},{passive:true});
+const ro=new ResizeObserver(all);ro.observe(K);ro.observe(B);all();document.fonts?.ready.then(all);requestAnimationFrame(tick);
+}
+</script>
+
+</body></html>
